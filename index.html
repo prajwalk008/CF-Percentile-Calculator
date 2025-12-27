@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codeforces Percentile Calculator</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+  </style>
+</head>
+<body>
+  <h1>Codeforces User Contest Percentile Calculator</h1>
+  <label for="userId">Enter Codeforces User ID:</label>
+  <input type="text" id="userId" placeholder="User ID">
+  <button onclick="fetchUserData()">Get Percentile</button>
+
+  <p id="message"></p>
+  <table border="1" id="resultTable" style="display:none;">
+    <thead>
+      <tr>
+        <th>Contest Name</th>
+        <th>Date</th>
+        <th>User Rating Before Contest</th>
+        <th>Rating Change</th>
+        <th>User Rating After Contest</th>
+        <th>Percentile</th>
+      </tr>
+    </thead>
+    <tbody id="resultBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
